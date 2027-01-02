@@ -16,7 +16,7 @@ APKSIGNER=$BUILD_TOOLS/apksigner
 KS=$ROOT/keystore/release.jks
 KS_PASS=ebook123456
 KS_ALIAS=ebook
-APK_NAME=${APK_NAME:-ebook-reader-1.0.apk}
+APK_NAME=${APK_NAME:-ebook-reader-1.1.apk}
 
 # javac 需要 JDK 11/17：JDK 21+ 会写入 d8 尚不支持的 class 属性
 JAVAC=${JAVAC:-}
